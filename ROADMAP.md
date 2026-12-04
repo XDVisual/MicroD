@@ -15,11 +15,9 @@ Launch your retro and console games from the same library as everything else:
 - MicroD will never include or download games or BIOS files. You use your own legally owned copies.
 
 ### Your whole library, from every launcher
-MicroD already shows Steam games you own but haven't installed. Next, the same for:
-- **Epic Games.** Epic keeps a catalog cache on your PC that MicroD can read without a login. An optional Epic sign-in would make the list exact.
-- **GOG.** From GOG Galaxy's local library database, including games from accounts you've linked inside Galaxy.
+MicroD already shows games you haven't installed from Steam, Epic Games (the ones your Epic launcher knows about) and Riot, each with one-click **Install**. Next:
+- **Your full Epic library.** Every game on your Epic account, including free games you've claimed but never installed.
 - **Ubisoft Connect, EA app and Xbox / Game Pass**, where each service makes it possible.
-- One-click **Install** for each of them, handed off to that launcher.
 
 ### Updates and install
 - **In-app updates:** MicroD tells you when a new version is out and updates in one click.

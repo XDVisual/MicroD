@@ -31,7 +31,13 @@ Everything MicroD learns stays on your PC. It doesn't need an account and doesn'
 
 ## Features
 
-- **Games from every launcher:** Steam, Epic Games, Riot, GOG, Ubisoft Connect, EA, Battle.net, Xbox / Game Pass and Rockstar. With a free Steam Web API key it also shows Steam games you own but haven't installed, with one-click install.
+- **Games from every launcher:** Steam, Epic Games, Riot (including Teamfight Tactics), GOG, Ubisoft Connect, EA, Battle.net, Xbox / Game Pass and Rockstar.
+- **Games you haven't installed, too:**
+  - **Steam:** with a free Steam Web API key, every Steam game you own.
+  - **Epic Games:** games your Epic launcher knows about, with Epic's own artwork.
+  - **Riot:** Riot games you haven't installed yet.
+
+  Each one has a one-click **Install** that opens its own launcher.
 - **Apps too:** installed programs (Discord, Chrome, OBS…), Store apps (Netflix, Disney+…) and any website you add.
 - **Make it yours:**
   - Rename, hide, favourite or re-categorise anything.
@@ -72,7 +78,7 @@ You only enter these once. MicroD remembers them across restarts and updates.
   - MicroD will find the emulators you already have, such as RetroArch, Dolphin, PCSX2, RPCS3, DuckStation, PPSSPP and Cemu.
   - You add a ROM folder per console, and your games appear on their own shelf with box art.
   - MicroD will never include or download games or BIOS files.
-- **📚 Owned games from every launcher:** games you own on Epic, GOG and other launchers, even when they aren't installed, with one-click install.
+- **📚 Your full Epic library:** every game on your Epic account, including free games you've claimed but never installed.
 - **⬆️ In-app updates:** MicroD will tell you when a new version is out and update in one click. A proper installer will also be offered.
 - **💡 Also planned:**
   - Collections and smart filters.
